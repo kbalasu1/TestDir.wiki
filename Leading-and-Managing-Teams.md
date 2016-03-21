@@ -5,7 +5,6 @@ Basic Principles
 <p>1. [[Threats to Decision Making in Teams | Threats to Decision Making in Teams]]</p>
 
 
-1. Threats to Decision Making in Teams
     Individual Biases
     1. Overconfidence	
     2. Confirmation bias	
@@ -17,3 +16,4 @@ Basic Principles
     6. Abilene paradox	
     7. Groupthink	
     8. Group polarization
+
