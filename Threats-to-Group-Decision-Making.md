@@ -1,6 +1,6 @@
 This is the main article - expounds more on these items
 
-1.	Overconfidence	
+<p>1.	Overconfidence	</p>
 -	Confidence in individual judgment is greater than objective accuracy. Teams are more confident than individuals
 -	To defend against it – Promote outside views – bring in outside counsel, trust and listen to them. Army style War Games are also a good check to overconfidence bias.
 ***
