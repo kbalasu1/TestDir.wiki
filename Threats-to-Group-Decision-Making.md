@@ -6,7 +6,7 @@ This is the main article - expounds more on these items
 ***
 
 
-2.	Confirmation bias
+<p>2.	Confirmation bias</p>
 -	 People only seek information to confirm what they already believe or what they want to believe.
 -	This is aided by selective attention, interpretation and recall. This is also a logical net for self fulfilling prophecies
 -	Examples – Avoiding looking at worst case scenarios, watching only fox news for your news.
