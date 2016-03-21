@@ -15,3 +15,8 @@ This is the main article - expounds more on these items
        *  Don’t be wedded to a certain outcome – think of all possible outcomes to a problem
        *  Build in disconfirmation tests.
        *  Encourage and reward open inquiry into multiple alternatives for team.
+
+<p>3.	Priming or Primacy Effect	</p>
+-	First impression clouds interpretation of new info
+-	To defend against – Thoroughly examine all relevant data (especially when it comes to interviewing people),  separate search from assessment, Use checklists to ensure that one aspect is not over clouding importance of something else.
+
