@@ -12,6 +12,6 @@ This is the main article - expounds more on these items
 -	Examples – Avoiding looking at worst case scenarios, watching only fox news for your news.
 -	To defend against this – 
 
-       *  a.	Don’t be wedded to a certain outcome – think of all possible outcomes to a problem
-*         b.	Build in disconfirmation tests.
-*         c.	Encourage and reward open inquiry into multiple alternatives for team.
+       *  Don’t be wedded to a certain outcome – think of all possible outcomes to a problem
+       *  Build in disconfirmation tests.
+       *  Encourage and reward open inquiry into multiple alternatives for team.
