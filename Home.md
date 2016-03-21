@@ -1,4 +1,4 @@
 
 Welcome to the TestDir wiki!
 
-[testlink]
+[testlink](http://google.com)
